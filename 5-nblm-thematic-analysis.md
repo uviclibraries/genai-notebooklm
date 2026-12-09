@@ -26,25 +26,21 @@ Step 1 - Getting Started
 {: .label .label-step}
 
 This activity uses the **British Columbia Colonial Dispatches** dataset, a set of 26 text files, one for each year in the 1800s, drawn from the historical record of the colony.
-1. Download the dataset. Please make note of where your web browser is saving the zip file for this exercise (usually in your Downloads or Desktop folders): <a href="images/survey-question-1.pdf" download>Survey Question Response 1</a>
+1. Download the dataset. Please make note of where your web browser is saving the zip file for this exercise (usually in your Downloads or Desktop folders): <a href="images/colonial-dispatches.zip" download>Colonial Dispatches</a>
+2. Unzip the folder and make note of where you save the folder (usually in the same folder the zipped folder is stored)
 3. Create a new notebook by clicking on the blue **New notebook** button on the right side of the screen.
 <img src="images/gemini-notebook-create-new.png" style="width:600px;padding:10px;border: 1px solid #555;" alt="Gemini Notebook Create new button"><br>
-4. Upload the two documents you downloaded by clicking on the blue **choose file** link in the middle of the page. You'll need to either select the two documents, and add them together, or do as the video below shows and add them individually:<br>
-<img src="images/nblm-add-surveys3.gif" style="width:800px;padding:10px;border: 1px solid #555;" alt="Add Survey Documents"><br>
-5. Good job! You're now ready to explore ways to summarize the survey responses!
+4. Upload the 26 text files you downloaded by clicking on the blue **choose file** link in the middle of the page. The best way to do this is by selecting all the files (usually using Ctrl+A/Cmd+A). 
+
 {: .step}
 
-Step 2 - Initial Exploration of Survey Question 1 Responses
+Step 2 - Initial Exploration
 {: .label .label-step}
 
-1. Let's limit our first summary to Survey Question 1 Responses:
-   - De-select **survey-question-2.pdf** file by clicking on the checkbox on the right of the file name.<br>
-   <img src="images/nblm-deselect-q-2.png" style="width:250px;padding:20px;border: 1px solid #555;" alt="Gemini Notebook Create new button"><br>
-   - You will now only be asking questions about the responses to _Survey Question 1_.
-3. Let's ask Gemini Notebook to summarize the responses to _Survey Question 1_ by typing the following into the chat box and pressing Enter: ```Please analyze the following short-answer survey responses from participants who attended a university-level workshop. Summarize the key feedback by identifying recurring themes, specific suggestions for improvement, and notable positive aspects. Highlight actionable insights and any patterns in participant opinions. Present the findings clearly, categorizing them into strengths, areas for improvement, and additional comments or suggestions. Ensure the summary is concise and easy to understand.```
-  - **Reflection**: Do the themes and suggestions questions look reasonable based on reading the comments in the _Survey Question 1_ PDF document?
-  - **Reflection**: In my response, two instructors are highlighted for being particularly expert and helpful. Do we know if that is because these two instructors teach most of the workshops, and equally expert and helpful instructors teach only a handful of workshops so aren't highlighted by Gemini Notebook? You don't have the data to evaluate this question, but it would be something to explore if this was your research project.
-4. Gemini Notebook provides linkable citations for the factual claims or interpretations it makes. Let's see if these citations can help validate Gemini Notebook's claims:
+Start broad, so you can see what the collection contains. Copy-paste or type each prompt into the chat and press Enter.
+1.```Give me a short overview of the kinds of documents in this collection and the years they cover.```
+  - **Reflection**: Do the years and document types match what you see in a few of the documents?
+2. Gemini Notebook provides linkable citations for the factual claims or interpretations it makes. Let's see if these citations can help validate Gemini Notebook's claims:
   - Click on the first citation link which is a **1** in a little grey circle.
   - The Source guide will appear on the right side of the Gemini Notebook interface. Please read the highlighted passage to see if it supports the claim that it's supposed to support. Does it seem accurate?<br>
 <img src="images/nblm-citation-check.png" style="width:800px;padding:10px;border: 1px solid #555;" alt="Citation Check"><br>
