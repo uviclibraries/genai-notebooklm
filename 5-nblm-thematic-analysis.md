@@ -46,6 +46,14 @@ Start by asking Gemini Notebook for candidate themes, then let's start building 
   - **Reflection**: Did the tool find passages a keyword search would have missed? Are the links to the theme convincing?
 4. ```How does [Theme] change from the earliest to the latest year? Identify any turning points and the dispatches where they occur.```
   - **Reflection**: Is the change gradual or sudden? Read the passage at each turning point in full. Does Gemini Notebook's summary match what the writer actually says?
+5. ```What tensions recur across the collection? Give examples from both sides of each tension.```
+  - **Reflection**: Does one side dominate at certain times? Which passages would you need to read to test the AI's framing?
+
+Step 3 - Test Themes
+{: .label .label-step}
+
+Good thematic analysis looks for evidence against a theme as well as for it, and it checks the AI's themes against close reading. For 
+1. ```What evidence in the dispatches would suggest that [Theme] is weaker?```
 {: .step}
 
 Step 3 - Studio Tools
