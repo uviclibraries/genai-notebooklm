@@ -34,58 +34,22 @@ This activity uses the **British Columbia Colonial Dispatches** dataset, a set o
 
 {: .step}
 
-Step 2 - Initial Exploration
+Step 2 - Identify and Trace Themes
 {: .label .label-step}
 
-Start broad, so you can see what the collection contains. Copy-paste or type each prompt into the chat and press Enter.
-1.```Give me a short overview of the kinds of documents in this collection and the years they cover.```
-  - **Reflection**: Do the years and document types match what you see in a few of the documents?
-2. Gemini Notebook provides linkable citations for the factual claims or interpretations it makes. Let's see if these citations can help validate Gemini Notebook's claims:
-  - Click on the first citation link which is a **1** in a little grey circle.
-  - The Source guide will appear on the right side of the Gemini Notebook interface. Please read the highlighted passage to see if it supports the claim that it's supposed to support. Does it seem accurate?<br>
-<img src="images/nblm-citation-check.png" style="width:800px;padding:10px;border: 1px solid #555;" alt="Citation Check"><br>
-  - Click on the second citation link which is a **2** in a little grey circle. Does the highlighted passage support the claim that it's supposed to support?
-  - Feel free to check out further citations in the document to see how it's done.
-5. Now close the **Source guide** by clicking on the little icon in the top right corner of the Source guide area (see image below).
-<img src="images/nblm-close-source-guide.png" style="float:right;width:250px;padding:10px;border: 1px solid #555;" alt="Citation Check">
-6. Let's check our Survey Question 2 responses:
-  - Click on the Sources checkbox to select **survey-question-2.pdf** and deselect the **survey-question-1.pdf** document.
-  <img src="images/nblm-deselect-q-1.png" style="float:right;width:250px;padding:10px;border: 1px solid #555;" alt="Deselect document 1 and select document 2">
-  - Let's ask Gemini Notebook to summarize the responses to _Survey Question 2_ by typing the following into the chat box and pressing Enter: ```Please analyze the following short-answer survey responses from participants who attended a university-level workshop. Summarize the key feedback by identifying recurring themes, specific suggestions for improvement, and notable positive aspects. Highlight actionable insights and any patterns in participant opinions. Present the findings clearly, categorizing them into strengths, areas for improvement, and additional comments or suggestions. Ensure the summary is concise and easy to understand.```
-  - Note that the summary is shorter for the responses to Survey Question 2. This isn't surprising as about half the number of people responded to this survey question compared to Question 1.
-  - Try looking at the citations to see how reasonable they look.
-  - You might want to try a follow-up question like: ```Please expand on the Actionable Insights section.```
-> - **Reflection**: What do you think of the quality of the summaries it created?
-> - **Reflection**: Could this help you in your research workflow? If so where, and would it be worth your time and effort to work on your prompting skills to make the most of Gemini Notebook features?
->  - **Reflection**: What potential drawback can you think of from over reliance on GenAI document summaries for your research?
+Start by asking Gemini Notebook for candidate themes, then let's start building a codebook: a clear definition of one theme that someone else could apply to the same passages. Copy-paste each prompt into the chat and press Enter.
+1.```Suggest 5-7 candidate themes for this collection. For each one, name the years it appears in and the documents where it is discussed most heavily.```
+  - **Reflection**: Pick one theme and open a document it cites. Is the theme really there, and is it discussed as heavily as the answer suggests? Which candidate themes seem too broad to be useful?
+2. Choose one theme of interest to you. Replacing [Theme] with its name, copy-paste: ```For [Theme], write a one-sentence definition, the years it appears in, and the passage that best illustrates it.```
+  - **Reflection**: Could someone reading only the definition tell which passages belong to this theme and which do not?
+3. ```For [Theme], find passages that are about it but do not use the obvious words. Look for euphemism, indirect reference, or an issue described by its effects rather than by name.```
+  - **Reflection**: Did the tool find passages a keyword search would have missed? Are the links to the theme convincing?
+4. ```How does [Theme] change from the earliest to the latest year? Identify any turning points and the dispatches where they occur.```
+  - **Reflection**: Is the change gradual or sudden? Read the passage at each turning point in full. Does Gemini Notebook's summary match what the writer actually says?
 {: .step}
 
 Step 3 - Studio Tools
 {: .label .label-step}
 
-1. Let's get ready to check out some of the Studio Tools that come with Gemini Notebook:
-   - Click on the **Select all sources** checkbox on the bottom right of the window.
-2. **Reports**:
-  - Reports are a quick way to summarize and understand the contents of the survey feedback information in your notebook in a general way. **NOTE**: Gemini Notebook does not provide inline citations in this type of document like it does when it responds to your prompts, which makes verifying factual claims more time-consuming.
-  - To create a briefing document, simply click on the **Reports** button on the right side of the page. You will be given options to choose from, as well as the ability to use one of a few predefined prompts, or type in your own prompt. It will take 30-60 seconds to generate the briefing document.<br>
-  - Once it is finished creating your briefing document, simply click on the document link directly below Studio Buttons on the right side of the page, and scan through the summary
-  > - **Reflection**: What do you think of the quality of the Summary?
-  > - **Reflection**: Are there any potential drawbacks or problems you can think of with this type of GenAI-created summary?
-3. **Data Table**: Create a customize table of data based on your prompt.
-  - To create a data table, simply click on the **Data Table** button on the right side of the page.
-  - Provide a prompt for your data table. For example ```Create a table with feedback for specific instructors. Include: workshop, instructor name, and a quote of the feedback given.```
-  - It will take 30-60 seconds to generate the briefing document.<br>
-  - Once it is finished creating your briefing document, simply click on the document link directly below Studio Buttons on the right side of the page, and scan through the summary
-  > - **Reflection**: What do you think of the quality of the data in the table?
-  > - **Reflection**: Are there any potential drawbacks or problems you can think of with this type of GenAI-created table?
-4. **Audio Overview**:
-  - To create an audio overview, all you need to do is click on the blue **Audio Overview** button . Select the options that make the most sense for you (including chaning the language if you like), as well as provide a prompt describing what you want, and who your target audience is.
-  - It typically takes between two and five minutes to generate the podcast, and the podcasts seem to be about 10 to 18 minutes long depending on how much information it needs to summarize.
-  - Once the audio overview has been generated, you can listen to it by clicking on the light blue play button.
-  - To download the audio overview to your computer to share with other people click on the **three vertical dots** to the right of the play button and then click on the **Download** button.
-  - If you don't want to wait for Gemini Notebook to create the podcast you can listen to the version it created for the DSC: [Podcast Summary Audio](images/nblm-podcast-summary.mp3){:target="_blank"} (12-min).
-  > - **Reflection**: What do you think of the quality of the audio overview it created?
-  > - **Reflection**: Can you think of any ways that this type of audio overview summary could be useful?
-  > - **Reflection**: Are there any potential drawbacks or problems you can think of with this type of GenAI-created audio overview summary?
 
 {: .step}
