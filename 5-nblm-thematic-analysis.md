@@ -1,7 +1,7 @@
 ---
 layout: default
 title: 5 - Conduct topic modelling on a historical database
-nav_order: 9
+<!-- nav_order: 8 -->
 parent: Workshop Activities
 customjs: http://code.jquery.com/jquery-1.4.2.min.js
 --- 
