@@ -69,6 +69,7 @@ In the chatbox, click on the button that looks like sliders.
 <img src="images/nblm-external-sources.png" style="width:600px;padding:10px;" alt="external_sources_toggle">
 Then, toggle the Web and Google Drive buttons till they're switched off:
 <img src="images/nblm-external-sources-1.png" style="width:600px;padding:10px;" alt="external_sources_toggle">
+<img src="images/nblm-external-sources-2.png" style="width:600px;padding:10px;" alt="external_sources_toggle">
 
 
 Now we use the **Notebook Guide / Studio** panel to generate more structured outputs.
