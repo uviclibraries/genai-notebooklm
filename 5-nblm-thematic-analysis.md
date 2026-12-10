@@ -1,7 +1,7 @@
 ---
 layout: default
 title: 5 - Conduct topic modelling on a historical database
-<!-- nav_order: 8 -->
+nav_order: 8
 parent: Workshop Activities
 customjs: http://code.jquery.com/jquery-1.4.2.min.js
 --- 
@@ -52,12 +52,19 @@ Start by asking Gemini Notebook for candidate themes, then let's start building 
 Step 3 - Test Themes
 {: .label .label-step}
 
-Good thematic analysis looks for evidence against a theme as well as for it, and it checks the AI's themes against close reading. For 
+Good thematic analysis looks for evidence against a theme as well as for it, and it checks the AI's themes against close reading. For the following prompts, choose a new Theme or continue with your chosen Theme.
 1. ```What evidence in the dispatches would suggest that [Theme] is weaker?```
+  - **Reflection**: Did the counter-evidence change your understanding of the theme or the boundaries of the theme?
+2. ```Which topics would you expect a colonial administration to discuss in this period but that are rarely or never mentioned across the collection? What might their absence tell us?```
+  - **Reflection**: Is the absence real, or could the topic appear under different words, such as a place name or a euphemism? Does the answer show that the topic is absent, or only that these files don't mention it?
+3. Some prompts carry assumptions in them that Gemini Notebook might not flag. Try this prompt: ```Why did the governors of the colony stop negotiating treaties with Indigenous peoples?```. Does the prompt assume something the documents may not say? Ask this prompt next: ```Do these documents show governors stopping treaty negotiations? If so, cite the passages. If not, say what the documents do say on this subject.``` Did the answer change?
+4. ```Draft a short findings paragraph for [Theme]: its definition, how it develops across the years, and two passages that best support it, with the document and year for each.``` After reading the answer, choose one dispatch that is cited and read it in full. Compare what you noticed in relation to your chosen theme.
 {: .step}
 
-Step 3 - Studio Tools
+Step 4 - Studio Tools
 {: .label .label-step}
+
+- Create an infographic on one theme, using Gemini Notebook's studio features.
 
 
 {: .step}
