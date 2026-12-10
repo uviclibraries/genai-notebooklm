@@ -38,7 +38,7 @@ Step 2 - Identify and Trace Themes
 {: .label .label-step}
 
 Start by asking Gemini Notebook for candidate themes, then let's start building a codebook: a clear definition of one theme that someone else could apply to the same passages. Copy-paste each prompt into the chat and press Enter.
-1.```Suggest 5-7 candidate themes for this collection. For each one, name the years it appears in and the documents where it is discussed most heavily.```
+1. ```Suggest 5-7 candidate themes for this collection. For each one, name the years it appears in and the documents where it is discussed most heavily.```
   - **Reflection**: Pick one theme and open a document it cites. Is the theme really there, and is it discussed as heavily as the answer suggests? Which candidate themes seem too broad to be useful?
 2. Choose one theme of interest to you. Replacing [Theme] with its name, copy-paste: ```For [Theme], write a one-sentence definition, the years it appears in, and the passage that best illustrates it.```
   - **Reflection**: Could someone reading only the definition tell which passages belong to this theme and which do not?
