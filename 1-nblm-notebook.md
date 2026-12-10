@@ -64,6 +64,9 @@ Step 2 – Explore the source summaries
 Step 3 – Use Notebook Guide: Reports & Study Guides
 {: .label .label-step}
 
+Before we start using Reports & Study Guides, let us make sure that Gemini Notebook is only pulling from the sources we uploaded.
+In the chatbox, click on the button that looks like sliders. 
+
 Now we use the **Notebook Guide / Studio** panel to generate more structured outputs.
 
 1. Open the **Notebook Guide / Studio** panel (exact name may vary by UI version).
